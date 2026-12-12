@@ -1,276 +1,355 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=143D2B&height=210&section=header&text=KUNJ%20SAMPAT&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20IN%20THE%20MAKING&descSize=15&descAlignY=63&descColor=D5E8D8" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=102F22&height=230&section=header&text=KUNJ%20SAMPAT&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%7C%20JAVA%20%7C%20AI&descSize=15&descAlignY=62&descColor=B8D9C3" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=347A52&center=true&vCenter=true&width=650&lines=Java+Backend+Development;Exploring+AI+Integration;Building+Real-World+Applications;Learning.+Building.+Improving." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=39845C&center=true&vCenter=true&width=650&lines=Turning+ideas+into+working+software.;Building+with+Java+and+Spring+Boot.;Exploring+the+intersection+of+Backend+and+AI.;Always+learning.+Always+building." />
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/kunjsampat">
-<img src="https://img.shields.io/badge/LINKEDIN-246344?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-173F2C?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:kunjsam31@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-438B62?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-2D6847?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://github.com/kunj-sampat">
-<img src="https://img.shields.io/badge/GITHUB-143D2B?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-102F22?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=kunj-sampat&label=PROFILE+VIEWS&color=246344&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=kunj-sampat&style=flat-square&color=39845C&label=PROFILE+VISITORS" />
 
 </div>
 
----
-
-<h2 align="center">01 / ABOUT ME</h2>
-
-<img align="right" width="34%" src="https://github-readme-stats.vercel.app/api?username=kunj-sampat&show_icons=true&hide_border=true&bg_color=F4F8F5&title_color=246344&icon_color=438B62&text_color=355C47&rank_icon=github" />
-
-Hi, I'm **Kunj Sampat**, an Information Technology undergraduate and aspiring Software Engineer.
-
-I'm passionate about developing software applications, understanding backend architecture and exploring the possibilities of Artificial Intelligence.
-
-- 🎓 B.Tech in Information Technology — SAKEC
-- 💻 Diploma in Computer Engineering — K.J. Somaiya College of Polytechnic
-- ☕ Learning Java and Data Structures & Algorithms.
-- ⚙️ Exploring backend engineering with Spring Boot.
-- 🤖 Interested in integrating AI into practical software applications.
-- 🚀 Focused on building meaningful projects and strengthening engineering fundamentals.
-
-<br clear="right"/>
-
----
-
-<h2 align="center">02 / TECHNOLOGY & TOOLS</h2>
+<br/>
 
 <div align="center">
 
-### Programming Languages
+<sub>01 — THE DEVELOPER</sub>
 
-<img src="https://skillicons.dev/icons?i=java,js,html,css&theme=light" />
-
-### Frameworks & Libraries
-
-<img src="https://skillicons.dev/icons?i=spring,react&theme=light" />
-
-### Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=light" />
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" />
+# Building with purpose. Growing with every commit.
 
 </div>
 
----
+I'm **Kunj Sampat**, an Information Technology undergraduate with an interest in software engineering, backend development and Artificial Intelligence.
 
-<h2 align="center">03 / SELECTED PROJECTS</h2>
+I enjoy turning ideas into practical applications, understanding how systems work behind the scenes, and continuously improving through hands-on development.
 
-<div align="center">
-
-<p>Some of the applications I've developed and the engineering concepts I'm exploring.</p>
-
-</div>
-
-<table width="100%">
+<table>
 <tr>
 <td width="50%" valign="top">
 
-<div align="center">
+**EDUCATION**
 
-### INVOICEMATE
+B.Tech — Information Technology
 
-<img src="./assets/invoicemate-preview.png" width="100%" alt="InvoiceMate project preview"/>
+SAKEC
 
-**Business Invoicing & Management Platform**
+Diploma — Computer Engineering
 
-</div>
-
-A full-stack business management application designed to simplify invoicing and business operations.
-
-**Key Features**
-- Invoice generation and management
-- GST-related functionality
-- Expense tracking and reports
-- Client management
-
-**Built With**
-
-![Java](https://img.shields.io/badge/Java-246344?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-438B62?style=flat-square&logo=springboot&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-246344?style=flat-square&logo=javascript&logoColor=white)
-
-<div align="center">
-
-[**EXPLORE PROJECT →**](https://github.com/kunj-sampat/InvoiceMate)
-
-</div>
+K.J. Somaiya College of Polytechnic
 
 </td>
 <td width="50%" valign="top">
 
-<div align="center">
+**ENGINEERING INTERESTS**
 
-### HACKHUB
-
-<img src="./assets/hackhub-preview.png" width="100%" alt="HackHub project preview"/>
-
-**Developer & Hackathon Platform**
-
-</div>
-
-A web-based project focused on creating an engaging platform around the developer and hackathon ecosystem.
-
-**Project Focus**
-- Clean user interface
-- Responsive web experience
-- Frontend development
-- Community-oriented platform
-
-**Built With**
-
-![HTML](https://img.shields.io/badge/HTML-E36C37?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-438B62?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-246344?style=flat-square&logo=javascript&logoColor=white)
-
-<div align="center">
-
-[**EXPLORE PROJECT →**](https://github.com/kunj-sampat/HackHub)
-
-</div>
+- Java Backend Development
+- Software Architecture
+- Data Structures & Algorithms
+- AI-powered Applications
+- Database Design
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-<h2 align="center">04 / CURRENT FOCUS</h2>
+<div align="center">
 
-<table width="100%">
+<sub>02 — TECHNOLOGY STACK</sub>
+
+# Tools of my trade.
+
+The technologies I'm learning, exploring and using to build software.
+
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+**01 / LANGUAGES**
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=java,js,html,css&theme=light" />
+
+<br/><br/>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+**02 / FRAMEWORKS**
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=spring,react&theme=light" />
+
+<br/><br/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+
+**03 / DATABASES**
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=light" />
+
+<br/><br/>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+**04 / DEVELOPMENT TOOLS**
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" />
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+<sub>03 — SELECTED WORK</sub>
+
+# Things I've built.
+
+A collection of projects focused on solving practical problems and exploring software development.
+
+<br/>
+
+</div>
+
+<table>
+<tr>
+<td width="100%" valign="top">
+
+<img src="https://img.shields.io/badge/01-FULL--STACK%20DEVELOPMENT-246344?style=flat-square" />
+
+# InvoiceMate
+
+### Invoicing. Management. Simplified.
+
+A full-stack business invoicing and management application designed to bring essential business operations into one place.
+
+**WHAT IT OFFERS**
+
+- Invoice creation and management
+- GST-related functionality
+- Expense tracking and reporting
+- Client management
+
+**TECHNOLOGIES**
+
+<img src="https://img.shields.io/badge/Java-173F2C?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring_Boot-438B62?style=flat-square&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-173F2C?style=flat-square&logo=javascript&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-438B62?style=flat-square&logo=postgresql&logoColor=white" />
+
+<br/>
+
+<a href="https://github.com/kunj-sampat/InvoiceMate">
+<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORY-173F2C?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="100%" valign="top">
+
+<img src="https://img.shields.io/badge/02-FRONTEND%20DEVELOPMENT-438B62?style=flat-square" />
+
+# HackHub
+
+### Connecting ideas with the developer ecosystem.
+
+A web-based project built around the developer and hackathon ecosystem, with an emphasis on a clean interface and engaging user experience.
+
+**PROJECT FOCUS**
+
+- Developer-oriented platform experience
+- Responsive frontend interface
+- Structured content presentation
+- Modern web development
+
+**TECHNOLOGIES**
+
+<img src="https://img.shields.io/badge/HTML5-173F2C?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-438B62?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-173F2C?style=flat-square&logo=javascript&logoColor=white" />
+
+<br/>
+
+<a href="https://github.com/kunj-sampat/HackHub">
+<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORY-173F2C?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+<sub>04 — WHAT'S NEXT</sub>
+
+# Currently exploring.
+
+</div>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
-### Backend Engineering
+### BACKEND ENGINEERING
 
-- Java programming
+- Java fundamentals
 - Object-Oriented Programming
 - Data Structures & Algorithms
 - Spring Boot
-- REST API development
+- REST APIs
 - Database management
 
 </td>
 <td width="50%" valign="top">
 
-### AI & Emerging Technologies
+### ARTIFICIAL INTELLIGENCE
 
-- AI-powered applications
-- LLM integration
-- AI-assisted development
-- Backend + AI architecture
-- Intelligent software solutions
+- AI integration
+- Large Language Models
+- Intelligent applications
+- Backend + AI systems
+- AI-powered workflows
 
 </td>
 </tr>
 </table>
 
----
-
-<h2 align="center">05 / GITHUB ANALYTICS</h2>
+<br/>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kunj-sampat&show_icons=true&hide_border=true&bg_color=F4F8F5&title_color=246344&icon_color=438B62&text_color=355C47&rank_icon=github" />
+<sub>05 — GITHUB INSIGHTS</sub>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunj-sampat&layout=compact&hide_border=true&bg_color=F4F8F5&title_color=246344&text_color=355C47" />
+# The work behind the code.
+
+A snapshot of my GitHub development activity.
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kunj-sampat&show_icons=true&hide_border=true&bg_color=F3F8F4&title_color=205C3A&icon_color=438B62&text_color=365D45&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunj-sampat&layout=compact&hide_border=true&bg_color=F3F8F4&title_color=205C3A&text_color=365D45" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=kunj-sampat&hide_border=true&background=F4F8F5&ring=438B62&fire=246344&currStreakLabel=246344&sideLabels=355C47&currStreakNum=246344&sideNums=246344&dates=648575" />
+<img width="80%" src="https://streak-stats.demolab.com?user=kunj-sampat&hide_border=true&background=F3F8F4&ring=438B62&fire=205C3A&currStreakLabel=205C3A&sideLabels=365D45&currStreakNum=205C3A&sideNums=205C3A&dates=648575" />
 
 <br/><br/>
 
 ### Contribution Activity
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=kunj-sampat&bg_color=F4F8F5&color=246344&line=438B62&point=143D2B&area=true&hide_border=true" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kunj-sampat&bg_color=F3F8F4&color=205C3A&line=438B62&point=143D2B&area=true&hide_border=true" />
 
 </div>
 
----
-
-<h2 align="center">06 / CONTRIBUTION SNAKE</h2>
+<br/>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kunj-sampat/kunj-sampat/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/>
+<sub>06 — MY APPROACH</sub>
+
+# Learn. Build. Refine.
 
 </div>
 
----
-
-<h2 align="center">07 / BEYOND THE CODE</h2>
-
-<div align="center">
-
-<table width="90%">
+<table>
 <tr>
 <td align="center" width="33%">
+
+### 01
+
+**LEARN**
+
 <br/>
-<strong>LEARN</strong>
-<br/><br/>
-Building strong fundamentals and continuously exploring new technologies.
-<br/><br/>
+
+Understand fundamentals. Explore new technologies. Stay curious.
+
 </td>
 <td align="center" width="33%">
+
+### 02
+
+**BUILD**
+
 <br/>
-<strong>BUILD</strong>
-<br/><br/>
-Turning ideas into practical applications through hands-on development.
-<br/><br/>
+
+Apply knowledge to practical projects. Turn concepts into software.
+
 </td>
 <td align="center" width="33%">
+
+### 03
+
+**REFINE**
+
 <br/>
-<strong>IMPROVE</strong>
-<br/><br/>
-Refining code, understanding architecture and growing as an engineer.
-<br/><br/>
+
+Improve code quality. Learn from mistakes. Keep getting better.
+
 </td>
 </tr>
 </table>
 
-</div>
-
----
-
-<h2 align="center">08 / LET'S CONNECT</h2>
+<br/>
 
 <div align="center">
 
-Interested in software development, backend engineering, AI or building something meaningful?
+<sub>07 — LET'S CONNECT</sub>
 
-Let's connect and grow together.
+# Good ideas start with conversations.
+
+I'm always interested in connecting with developers, exchanging ideas and exploring opportunities to create meaningful technology.
 
 <br/>
 
 <a href="https://www.linkedin.com/in/kunjsampat">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-246344?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-173F2C?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
 <a href="mailto:kunjsam31@gmail.com">
-<img src="https://img.shields.io/badge/GET_IN_TOUCH-438B62?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/SEND%20AN%20EMAIL-438B62?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=143D2B&height=85&section=footer&text=BUILDING.%20LEARNING.%20IMPROVING.&fontColor=FFFFFF&fontSize=18&fontAlignY=55"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=102F22&height=100&section=footer&text=BUILDING%20WHAT'S%20NEXT.&fontSize=23&fontColor=FFFFFF&fontAlignY=55" />
 
-<sub>Designed with intention. Built with curiosity.</sub>
+<sub>© Kunj Sampat · Built with curiosity and a commitment to continuous learning.</sub>
 
 </div>
