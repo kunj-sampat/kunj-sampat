@@ -44,10 +44,10 @@ I build Java backend applications, explore AI integration, and learn by shipping
 
 | Project | What it does | Built with |
 |---|---|---|
+| [**InvoiceMate**](https://github.com/kunj-sampat/InvoiceMate) | Invoicing and finance app for Indian freelancers and small businesses | Web app |
 | [**Signatory**](https://github.com/kunj-sampat/Signatory) | Multi-tenant contract lifecycle management SaaS | Java 21, Spring Boot, PostgreSQL |
 | [**HackHub**](https://github.com/kunj-sampat/HackHub) | Aggregates live hackathons from Unstop, Devpost, MLH and more | Node.js, Express, SQLite |
 | [**LinkShelf**](https://github.com/kunj-sampat/LinkShelf) | Local-first Chrome extension for saving and organizing links | React, TypeScript, Tailwind CSS |
-| [**CineFind**](https://github.com/kunj-sampat/CineFind) | Movie search and personal watchlist app | HTML, CSS, JavaScript |
 
 ---
 
